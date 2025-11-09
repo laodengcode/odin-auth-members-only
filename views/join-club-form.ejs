@@ -1,0 +1,12 @@
+<h1><%= title %></h1>
+
+<form action="/join-club" method="POST">
+  <label for="passcode">Secret Passcode:</label>
+  <input type="password" name="passcode" id="passcode" required />
+
+  <button type="submit">Join Club</button>
+</form>
+
+<% if (locals.error) { %>
+<p><%= error %></p>
+<% } %>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <% if (user) { %>
+        <li><a href="/create-message">New Message</a></li>
+        <li><a href="/join-club">Join Club</a></li>
+        <li><a href="/log-out">Log Out</a></li>
+        <% } else { %>
+        <li><a href="/sign-up">Sign Up</a></li>
+        <li><a href="/log-in">Log In</a></li>
+        <% } %>
+      </ul>
+    </nav>
+    <main><%- body %></main>
+  </body>
+</html>
